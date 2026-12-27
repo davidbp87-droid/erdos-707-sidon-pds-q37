@@ -28,7 +28,7 @@ No complete solution, not prize-eligible; nothing claimed for q>71
 or non-Singer PDS of order >37.
 
 Repo: https://github.com/davidbp87-droid/erdos-707-sidon-pds-q37
-Commit: TO_FILL
+Commit: adcf7380277b386cd538b6b24f2d6ea71e0cfe3a (package; this file updated in follow-up commit)
 
 Divulgación IA: Muse (Meta) Spark 1.3 produjo el trabajo; David
 autorizó y no comprobó personalmente las matemáticas; sin peer review.
